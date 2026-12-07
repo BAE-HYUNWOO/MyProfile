@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hyunwoo Bae — Peking University student interested in AI, data science and machine learning.">
+<meta name="theme-color" content="#f7f8fa">
+<title>Hyunwoo Bae | Personal Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="header">
+  <div class="header-inner">
+    <a class="wordmark" href="#home"><span class="mark">HB</span><span>HYUNWOO BAE</span></a>
+    <nav aria-label="Main navigation" class="nav">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#research" data-i18n="navResearch">Research</a>
+      <a href="#credentials" data-i18n="navCredentials">Credentials</a>
+      <a href="#experience" data-i18n="navExperience">Experience</a>
+    </nav>
+    <div class="languages" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="zh" aria-pressed="false" lang="zh-CN">中文</button>
+      <button type="button" data-lang="ko" aria-pressed="false" lang="ko">한국어</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="container">
+  <section id="home" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow" data-i18n="eyebrow">ACADEMIC &amp; PROFESSIONAL PORTFOLIO</p>
+      <h1 id="profile-name">Hyunwoo Bae</h1>
+      <p class="native-name" id="native-name">BAE HYUNWOO · 裴贤优 · 배현우</p>
+      <p class="affiliation" data-i18n="affiliation">Peking University · School of Information Management</p>
+      <p class="intro" data-i18n="intro">I am an undergraduate student in Big Data Management and Application at Peking University, exploring the reliability and reasoning capabilities of large language models.</p>
+      <div class="actions" id="profile-actions"><a class="button primary" href="#research" data-i18n="explore">Explore my work <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="profile-pane">
+      <div class="portrait" id="portrait"><span>HB</span><span class="portrait-caption" data-i18n="portrait">HYUNWOO BAE</span></div>
+      <div class="profile-meta"><span class="dot"></span><span data-i18n="status">Undergraduate · Expected graduation July 2027</span></div>
+      <div class="profile-location" data-i18n="location">Beijing, China</div>
+    </div>
+  </section>
+  <section class="section education" id="education">
+    <div class="section-head"><div><p class="eyebrow" data-i18n="educationKicker">01 / BACKGROUND</p><h2 data-i18n="educationTitle">Education</h2></div></div>
+    <article class="edu-card">
+      <div class="edu-mark" aria-hidden="true">PKU</div>
+      <div class="edu-content"><h3 data-i18n="university">Peking University</h3><p data-i18n="department">School of Information Management</p><p class="muted" data-i18n="major">Big Data Management and Application</p></div>
+      <span class="pill" data-i18n="graduation">Expected Jul 2027</span>
+    </article>
+  </section>
+  <section class="section" id="research">
+    <div class="section-head"><div><p class="eyebrow" data-i18n="researchKicker">02 / FOCUS</p><h2 data-i18n="researchTitle">Research &amp; projects</h2></div><p class="section-note" data-i18n="researchNote">Selected research interests and current directions.</p></div>
+    <div class="cards" id="research-list"></div>
+    <div class="publications" id="publications-section" hidden><h3 data-i18n="publicationsTitle">Publications &amp; preprints</h3><div id="publications-list" class="stack"></div></div>
+  </section>
+  <section class="section" id="credentials">
+    <div class="section-head"><div><p class="eyebrow" data-i18n="credentialsKicker">03 / QUALIFICATIONS</p><h2 data-i18n="credentialsTitle">Credentials &amp; skills</h2></div><p class="section-note" data-i18n="credentialsNote">Language qualifications and technical interests.</p></div>
+    <div class="credential-grid" id="credentials-list"></div>
+    <div class="skills"><h3 data-i18n="skillsTitle">Technical areas</h3><div id="skills-list" class="tags"></div></div>
+  </section>
+  <section class="section last" id="experience">
+    <div class="section-head"><div><p class="eyebrow" data-i18n="experienceKicker">04 / ACTIVITIES</p><h2 data-i18n="experienceTitle">Experience &amp; activities</h2></div></div>
+    <div id="experience-list" class="stack"></div>
+    <div id="awards-section" hidden class="publications"><h3 data-i18n="awardsTitle">Awards &amp; honors</h3><div id="awards-list" class="stack"></div></div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> Hyunwoo Bae</span><span data-i18n="footer">Academic &amp; professional portfolio</span><a href="#home" data-i18n="backTop">Back to top ↑</a></div></footer>
+<dialog id="proof-dialog" aria-labelledby="proof-title"><div class="dialog-head"><h2 id="proof-title"></h2><button id="close-dialog" class="close" type="button" aria-label="Close">×</button></div><div id="proof-content"></div><div class="dialog-footer"><a id="proof-open" target="_blank" rel="noopener noreferrer" class="button secondary" data-i18n="openFile">Open original ↗</a></div></dialog>
+</body>
+</html>

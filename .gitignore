@@ -1,0 +1,6 @@
+# Private content: never put secrets or original identity documents in public assets.
+private/
+*.env
+.env*
+.DS_Store
+Thumbs.db
